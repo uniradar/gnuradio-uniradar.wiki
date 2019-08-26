@@ -2,6 +2,7 @@
 
 
 1、添加threadexceptionhandle.h和threadexceptionhandle.cpp到gnuradio源码树中：/gnuradio-3.8.0.0/gnuradio-runtime/lib
+
 2、scheduler_tpb.cc中添加信号注册和信号处理函数
   在scheduler_tpb::scheduler_tpb函数中调用： threadExceptionHandle::init();
 
