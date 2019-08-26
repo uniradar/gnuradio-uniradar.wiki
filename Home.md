@@ -7,12 +7,16 @@
   在scheduler_tpb::scheduler_tpb函数中调用： threadExceptionHandle::init();
 
 3、在模块基类block中作如下修改
+
 block.h:
+
 virtual int error_handle(int noutput_items,
                              gr_vector_int& ninput_items,
                              gr_vector_const_void_star& input_items,
                              gr_vector_void_star& output_items);
+
 block.cc:
+
 int block::error_handle(int noutput_items,
                         gr_vector_int& ninput_items,
                         gr_vector_const_void_star& input_items,
